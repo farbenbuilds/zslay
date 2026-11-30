@@ -1,0 +1,238 @@
+{
+  "benchmark": "zslay-echo",
+  "cases": [
+    {
+      "benchmark": "zslay-echo",
+      "connections": 1,
+      "duration_seconds": 5.0,
+      "errors": 0,
+      "name": "echo_1c_128b",
+      "ops_per_sec": 20593.11387483525,
+      "payload_bytes": 128,
+      "repetitions": 3,
+      "rtt_ns": {
+        "p50": 62541,
+        "p95": 72642,
+        "p99": 86254
+      },
+      "samples": [
+        {
+          "duration_seconds": 5.000117767000006,
+          "errors": 0,
+          "operations": 90234,
+          "ops_per_sec": 18046.37494651231,
+          "rtt_ns": {
+            "p50": 62541,
+            "p95": 72642,
+            "p99": 86254
+          }
+        },
+        {
+          "duration_seconds": 5.0001180309999995,
+          "errors": 0,
+          "operations": 102968,
+          "ops_per_sec": 20593.11387483525,
+          "rtt_ns": {
+            "p50": 36154,
+            "p95": 63369,
+            "p99": 73871
+          }
+        },
+        {
+          "duration_seconds": 5.000087435000012,
+          "errors": 0,
+          "operations": 103074,
+          "ops_per_sec": 20614.439515296148,
+          "rtt_ns": {
+            "p50": 62958,
+            "p95": 74841,
+            "p99": 87742
+          }
+        }
+      ],
+      "schema_version": 1,
+      "warmup_seconds": 1.0
+    },
+    {
+      "benchmark": "zslay-echo",
+      "connections": 1,
+      "duration_seconds": 5.0,
+      "errors": 0,
+      "name": "echo_1c_1024b",
+      "ops_per_sec": 11457.39760736277,
+      "payload_bytes": 1024,
+      "repetitions": 3,
+      "rtt_ns": {
+        "p50": 93188,
+        "p95": 110315,
+        "p99": 120540
+      },
+      "samples": [
+        {
+          "duration_seconds": 5.000088323999989,
+          "errors": 0,
+          "operations": 57288,
+          "ops_per_sec": 11457.39760736277,
+          "rtt_ns": {
+            "p50": 93188,
+            "p95": 110315,
+            "p99": 120540
+          }
+        },
+        {
+          "duration_seconds": 5.000133115999972,
+          "errors": 0,
+          "operations": 59934,
+          "ops_per_sec": 11986.480881522262,
+          "rtt_ns": {
+            "p50": 80781,
+            "p95": 106452,
+            "p99": 119679
+          }
+        },
+        {
+          "duration_seconds": 5.000177916000041,
+          "errors": 0,
+          "operations": 56854,
+          "ops_per_sec": 11370.395404946134,
+          "rtt_ns": {
+            "p50": 96818,
+            "p95": 113706,
+            "p99": 123766
+          }
+        }
+      ],
+      "schema_version": 1,
+      "warmup_seconds": 1.0
+    },
+    {
+      "benchmark": "zslay-echo",
+      "connections": 64,
+      "duration_seconds": 5.0,
+      "errors": 0,
+      "name": "echo_64c_128b",
+      "ops_per_sec": 34539.89318230933,
+      "payload_bytes": 128,
+      "repetitions": 3,
+      "rtt_ns": {
+        "p50": 1831772,
+        "p95": 1948706,
+        "p99": 2347409
+      },
+      "samples": [
+        {
+          "duration_seconds": 5.001348333999999,
+          "errors": 0,
+          "operations": 169386,
+          "ops_per_sec": 33868.06690677507,
+          "rtt_ns": {
+            "p50": 1831772,
+            "p95": 2226382,
+            "p99": 2257908
+          }
+        },
+        {
+          "duration_seconds": 5.001509224000017,
+          "errors": 0,
+          "operations": 175525,
+          "ops_per_sec": 35094.40693575724,
+          "rtt_ns": {
+            "p50": 1794508,
+            "p95": 1896846,
+            "p99": 2347409
+          }
+        },
+        {
+          "duration_seconds": 5.00105773599995,
+          "errors": 0,
+          "operations": 172736,
+          "ops_per_sec": 34539.89318230933,
+          "rtt_ns": {
+            "p50": 1841995,
+            "p95": 1948706,
+            "p99": 2761267
+          }
+        }
+      ],
+      "schema_version": 1,
+      "warmup_seconds": 1.0
+    },
+    {
+      "benchmark": "zslay-echo",
+      "connections": 64,
+      "duration_seconds": 5.0,
+      "errors": 0,
+      "name": "echo_64c_1024b",
+      "ops_per_sec": 15186.89957257299,
+      "payload_bytes": 1024,
+      "repetitions": 3,
+      "rtt_ns": {
+        "p50": 4137432,
+        "p95": 4504371,
+        "p99": 4847822
+      },
+      "samples": [
+        {
+          "duration_seconds": 5.001547527000014,
+          "errors": 0,
+          "operations": 75958,
+          "ops_per_sec": 15186.89957257299,
+          "rtt_ns": {
+            "p50": 4216675,
+            "p95": 4522989,
+            "p99": 4847822
+          }
+        },
+        {
+          "duration_seconds": 5.001399160999995,
+          "errors": 0,
+          "operations": 75688,
+          "ops_per_sec": 15133.365197123501,
+          "rtt_ns": {
+            "p50": 4137432,
+            "p95": 4504371,
+            "p99": 5231040
+          }
+        },
+        {
+          "duration_seconds": 5.00181842500001,
+          "errors": 0,
+          "operations": 76216,
+          "ops_per_sec": 15237.658292243954,
+          "rtt_ns": {
+            "p50": 4122360,
+            "p95": 4413000,
+            "p99": 4489257
+          }
+        }
+      ],
+      "schema_version": 1,
+      "warmup_seconds": 1.0
+    }
+  ],
+  "contract_sha256": "0d9d35373fdc3a4a064ed27b72538ac2b3c4c90b3bfefc3a3015991821d0326e",
+  "duration_seconds": 5.0,
+  "github": {
+    "event": "schedule",
+    "repository": "farbenbuilds/zslay",
+    "run_attempt": "1",
+    "run_id": "46429741397"
+  },
+  "record_id": "46429741397-1-5a3dd8e713d6",
+  "recorded_at": "2026-11-30T13:37:27Z",
+  "repetitions": 3,
+  "runner": {
+    "cpu": "Intel(R) Xeon(R) 6975P-C",
+    "image": "ubuntu26",
+    "kernel": "7.0.0-1018-aws",
+    "machine": "x86_64"
+  },
+  "schema_version": 1,
+  "source_sha": "5a3dd8e713d63dc164fb54097136c66723b9d9d3",
+  "toolchain": {
+    "flake_lock_sha256": "ad18a9e9aa7c58a7d7ba611320161e83ebf14ca2cc95582f5517d056ed31616f",
+    "optimize": "ReleaseFast",
+    "zig": "0.17.1"
+  },
+  "warmup_seconds": 1.0
+}
