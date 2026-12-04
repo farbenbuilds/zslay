@@ -1,0 +1,238 @@
+{
+  "benchmark": "zslay-echo",
+  "cases": [
+    {
+      "benchmark": "zslay-echo",
+      "connections": 1,
+      "duration_seconds": 5.0,
+      "errors": 0,
+      "name": "echo_1c_128b",
+      "ops_per_sec": 12559.322099879899,
+      "payload_bytes": 128,
+      "repetitions": 3,
+      "rtt_ns": {
+        "p50": 73310,
+        "p95": 94722,
+        "p99": 115985
+      },
+      "samples": [
+        {
+          "duration_seconds": 5.0001775820000205,
+          "errors": 0,
+          "operations": 64732,
+          "ops_per_sec": 12945.940206809186,
+          "rtt_ns": {
+            "p50": 89175,
+            "p95": 105889,
+            "p99": 115985
+          }
+        },
+        {
+          "duration_seconds": 5.000115989999983,
+          "errors": 0,
+          "operations": 62525,
+          "ops_per_sec": 12504.709915739417,
+          "rtt_ns": {
+            "p50": 72569,
+            "p95": 89174,
+            "p99": 102364
+          }
+        },
+        {
+          "duration_seconds": 5.000110634999999,
+          "errors": 0,
+          "operations": 62798,
+          "ops_per_sec": 12559.322099879899,
+          "rtt_ns": {
+            "p50": 73310,
+            "p95": 94722,
+            "p99": 151257
+          }
+        }
+      ],
+      "schema_version": 1,
+      "warmup_seconds": 1.0
+    },
+    {
+      "benchmark": "zslay-echo",
+      "connections": 1,
+      "duration_seconds": 5.0,
+      "errors": 0,
+      "name": "echo_1c_1024b",
+      "ops_per_sec": 7710.128561839915,
+      "payload_bytes": 1024,
+      "repetitions": 3,
+      "rtt_ns": {
+        "p50": 119810,
+        "p95": 143346,
+        "p99": 154612
+      },
+      "samples": [
+        {
+          "duration_seconds": 5.00010082,
+          "errors": 0,
+          "operations": 38465,
+          "ops_per_sec": 7692.844881475809,
+          "rtt_ns": {
+            "p50": 119920,
+            "p95": 149034,
+            "p99": 169785
+          }
+        },
+        {
+          "duration_seconds": 5.000176027000009,
+          "errors": 0,
+          "operations": 38552,
+          "ops_per_sec": 7710.128561839915,
+          "rtt_ns": {
+            "p50": 119810,
+            "p95": 141212,
+            "p99": 154412
+          }
+        },
+        {
+          "duration_seconds": 5.00014346399999,
+          "errors": 0,
+          "operations": 39359,
+          "ops_per_sec": 7871.57414249746,
+          "rtt_ns": {
+            "p50": 119680,
+            "p95": 143346,
+            "p99": 154612
+          }
+        }
+      ],
+      "schema_version": 1,
+      "warmup_seconds": 1.0
+    },
+    {
+      "benchmark": "zslay-echo",
+      "connections": 64,
+      "duration_seconds": 5.0,
+      "errors": 0,
+      "name": "echo_64c_128b",
+      "ops_per_sec": 22977.044247044978,
+      "payload_bytes": 128,
+      "repetitions": 3,
+      "rtt_ns": {
+        "p50": 2763056,
+        "p95": 2914213,
+        "p99": 3040604
+      },
+      "samples": [
+        {
+          "duration_seconds": 5.002514630000007,
+          "errors": 0,
+          "operations": 114943,
+          "ops_per_sec": 22977.044247044978,
+          "rtt_ns": {
+            "p50": 2760592,
+            "p95": 2914213,
+            "p99": 3040604
+          }
+        },
+        {
+          "duration_seconds": 5.002149618999965,
+          "errors": 0,
+          "operations": 110950,
+          "ops_per_sec": 22180.464090592563,
+          "rtt_ns": {
+            "p50": 2763056,
+            "p95": 2918560,
+            "p99": 3126082
+          }
+        },
+        {
+          "duration_seconds": 5.001817473000017,
+          "errors": 0,
+          "operations": 115610,
+          "ops_per_sec": 23113.598331819736,
+          "rtt_ns": {
+            "p50": 2777397,
+            "p95": 2821524,
+            "p99": 2857558
+          }
+        }
+      ],
+      "schema_version": 1,
+      "warmup_seconds": 1.0
+    },
+    {
+      "benchmark": "zslay-echo",
+      "connections": 64,
+      "duration_seconds": 5.0,
+      "errors": 0,
+      "name": "echo_64c_1024b",
+      "ops_per_sec": 10246.792685525581,
+      "payload_bytes": 1024,
+      "repetitions": 3,
+      "rtt_ns": {
+        "p50": 5898883,
+        "p95": 6001627,
+        "p99": 7593711
+      },
+      "samples": [
+        {
+          "duration_seconds": 5.001656644999969,
+          "errors": 0,
+          "operations": 50198,
+          "ops_per_sec": 10036.27469114292,
+          "rtt_ns": {
+            "p50": 5898883,
+            "p95": 5965783,
+            "p99": 5981056
+          }
+        },
+        {
+          "duration_seconds": 5.002638539999964,
+          "errors": 0,
+          "operations": 51261,
+          "ops_per_sec": 10246.792685525581,
+          "rtt_ns": {
+            "p50": 5907216,
+            "p95": 6001627,
+            "p99": 7593711
+          }
+        },
+        {
+          "duration_seconds": 5.002118057000018,
+          "errors": 0,
+          "operations": 51937,
+          "ops_per_sec": 10383.001642138133,
+          "rtt_ns": {
+            "p50": 5898592,
+            "p95": 7834084,
+            "p99": 7870127
+          }
+        }
+      ],
+      "schema_version": 1,
+      "warmup_seconds": 1.0
+    }
+  ],
+  "contract_sha256": "0d9d35373fdc3a4a064ed27b72538ac2b3c4c90b3bfefc3a3015991821d0326e",
+  "duration_seconds": 5.0,
+  "github": {
+    "event": "schedule",
+    "repository": "farbenbuilds/zslay",
+    "run_attempt": "1",
+    "run_id": "47264893279"
+  },
+  "record_id": "47264893279-1-5a3dd8e713d6",
+  "recorded_at": "2026-12-04T04:16:18Z",
+  "repetitions": 3,
+  "runner": {
+    "cpu": "AMD EPYC 9V74 80-Core Processor",
+    "image": "ubuntu26",
+    "kernel": "7.0.0-1020-azure",
+    "machine": "x86_64"
+  },
+  "schema_version": 1,
+  "source_sha": "5a3dd8e713d63dc164fb54097136c66723b9d9d3",
+  "toolchain": {
+    "flake_lock_sha256": "ad18a9e9aa7c58a7d7ba611320161e83ebf14ca2cc95582f5517d056ed31616f",
+    "optimize": "ReleaseFast",
+    "zig": "0.17.1"
+  },
+  "warmup_seconds": 1.0
+}
