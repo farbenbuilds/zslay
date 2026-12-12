@@ -47,7 +47,7 @@ If a skill cannot be loaded, review against `AGENTS.md` and `CODING_CONVENTION.m
 - Errors: explicit error sets, typed failures, no silent fallbacks or default substitution.
 - Layout: `packed struct` for wire formats, `extern struct` for FFI, `_len` and `_sent` naming.
 - FFI: header and implementation in lockstep, alignment validation, bounded work per call.
-- Tests: every changed behavior is exercised in `src/test.zig`.
+- Tests: every changed behavior is exercised in the `tests/` tree.
 - Docs: documentation updated when behavior, layout, or workflow changed.
 - Git hygiene: conventional commit subject, lowercase, no emojis, branch naming.
 - YAGNI: new code has a current caller and no speculative configuration.

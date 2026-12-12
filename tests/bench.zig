@@ -1,5 +1,5 @@
 const std = @import("std");
-const root = @import("root.zig");
+const root = @import("zslay");
 
 const WarmupOperations = 10_000;
 const IterationsPerSample = 100_000;

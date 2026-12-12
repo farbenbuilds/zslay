@@ -1,6 +1,6 @@
 # WebSocket core benchmark contract
 
-`zslay-core` measures operations within the Zig WebSocket framing library. It does not start a server, open sockets, include transport I/O, or measure end-to-end WebSocket throughput. Case definitions and fixed workloads live in `src/bench.zig`; the runner emits one JSON object on standard output. Change the schema version and benchmark identity when changing a workload or its measurement method, so incompatible results do not share a history series.
+`zslay-core` measures operations within the Zig WebSocket framing library. It does not start a server, open sockets, include transport I/O, or measure end-to-end WebSocket throughput. Case definitions and fixed workloads live in `tests/bench.zig`; the runner emits one JSON object on standard output. Change the schema version and benchmark identity when changing a workload or its measurement method, so incompatible results do not share a history series.
 
 For real loopback socket round trips, see the separate [echo benchmark contract](ECHO_CONTRACT.md). Core and echo rates measure different work and belong to separate history namespaces.
 

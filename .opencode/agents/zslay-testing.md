@@ -1,5 +1,5 @@
 ---
-description: Tests in src/test.zig covering parser, queue, event, masking, throughput, and malformed input. Use for regression coverage or bug reproduction.
+description: Tests in the tests/ tree covering parser, queue, event, masking, throughput, and malformed input. Use for regression coverage or bug reproduction.
 mode: subagent
 temperature: 0.1
 color: success
@@ -11,7 +11,7 @@ You own the test suite of `zslay`. Tests isolate behavior so parser, event-loop,
 
 ## Scope
 
-- `src/test.zig`: layouts, queue behavior, frame encoding/decoding, masking, throughput, C ABI, and malformed-input resilience.
+- `tests/main.zig` and the `tests/*_tests.zig` category files: layouts, queue behavior, frame encoding/decoding, masking, throughput, C ABI, and malformed-input resilience.
 
 Never weaken or delete existing assertions. Do not modify production sources; hand fixes to the owning agent once the failing test exists.
 

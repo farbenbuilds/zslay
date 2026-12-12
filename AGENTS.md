@@ -2,7 +2,7 @@
 
 ## Project Structure & Module Organization
 
-The public Zig API starts in `src/root.zig`. Keep protocol types and layouts in `src/types.zig`, pure header and masking operations in `src/frame.zig`, caller-backed collections in `src/queue.zig`, connection state in `src/event.zig`, and C ABI exports in `src/c_api.zig`. Tests live in `src/test.zig`; the README banner is under `misc/`. Build configuration is in `build.zig`, `build.zig.zon`, and `flake.nix`. See `CODEBASE.md` for the full file map.
+The public Zig API starts in `src/root.zig`. Keep protocol types and layouts in `src/types.zig`, pure header and masking operations in `src/frame.zig`, caller-backed collections in `src/queue.zig`, connection state in `src/event.zig`, and C ABI exports in `src/c_api.zig`. Tests live in `tests/main.zig` and the category files under `tests/`; the README banner is under `misc/`. Build configuration is in `build.zig`, `build.zig.zon`, and `flake.nix`. See `CODEBASE.md` for the full file map.
 
 Core code must remain zero-allocation and I/O-agnostic. Use caller-provided buffers, flat data layouts, static dispatch, and explicit integer-backed FFI types. Do not add socket operations or heap allocators to parser paths.
 
@@ -104,7 +104,7 @@ Define public types at file scope with explicit names. Extract repeated or inlin
 
 ## Testing Guidelines
 
-Use Zig `test` blocks in `src/test.zig`, named `<Area>: <behavior>`, such as `Frame: decode simple unmasked text frame`. Add focused regression tests for parser, queue, layout, masking, and state-machine changes. No numeric coverage target is defined; changed behavior must be exercised. Run `zig build test` before opening a pull request. RSV1 changes must cover default rejection, negotiated acceptance, continuation/control/second-data-frame rejection, queue revalidation, reset, and default-strict ABI behavior.
+Use Zig `test` blocks in the category files under `tests/`, named `<Area>: <behavior>`, such as `Frame: decode simple unmasked text frame`. Add focused regression tests for parser, queue, layout, masking, and state-machine changes. No numeric coverage target is defined; changed behavior must be exercised. Run `zig build test` before opening a pull request. RSV1 changes must cover default rejection, negotiated acceptance, continuation/control/second-data-frame rejection, queue revalidation, reset, and default-strict ABI behavior.
 
 ## Commit & Pull Request Guidelines
 

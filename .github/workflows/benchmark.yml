@@ -6,6 +6,7 @@ on:
       - main
     paths:
       - 'src/**'
+      - 'tests/**'
       - 'include/**'
       - 'build.zig'
       - 'flake.nix'
@@ -89,9 +90,15 @@ jobs:
         if: github.event_name == 'pull_request'
         id: baseline
         run: |
-          if test -f baseline/src/bench.zig && \
+          bench_file=""
+          if test -f baseline/tests/bench.zig; then
+            bench_file=baseline/tests/bench.zig
+          elif test -f baseline/src/bench.zig; then
+            bench_file=baseline/src/bench.zig
+          fi
+          if test -n "$bench_file" && \
              grep -q 'b.step("bench"' baseline/build.zig && \
-             grep -q 'schema_version' baseline/src/bench.zig; then
+             grep -q 'schema_version' "$bench_file"; then
             cd baseline
             nix develop -c zig build bench -Doptimize=ReleaseFast > ../baseline.json
             echo 'available=true' >> "$GITHUB_OUTPUT"

@@ -50,7 +50,7 @@ Zig backend (run from project root):
 
 ```bash
 zig build                 # build the static library artifact (outputs to zig-out/lib/)
-zig build test            # run unit tests in src/test.zig and the C ABI smoke test
+zig build test            # run unit tests from tests/main.zig and the C ABI smoke test
 zig build bench           # run the standalone encode/decode benchmark
 zig build check           # run semantic linter (type-check without emitting binaries)
 zig fmt --check .         # verify code formatting
@@ -60,7 +60,7 @@ zig fmt .                 # format code automatically
 
 ## Testing
 
-Tests are managed by the built-in Zig testing framework. We isolate tests in `src/test.zig` to keep the public API (`src/root.zig`) clean.
+Tests are managed by the built-in Zig testing framework. We isolate tests in the `tests/` tree to keep the public API (`src/root.zig`) clean. `tests/main.zig` is the aggregator: it imports every category file from a `comptime` block so Zig discovers their tests, and `refAllDecls(root)` forces semantic analysis of the public module.
 
 Before submitting a pull request, ensure all tests pass:
 

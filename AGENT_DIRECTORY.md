@@ -32,7 +32,7 @@ For contributor workflow see [CONTRIBUTE.md](CONTRIBUTE.md); for code style see 
 | `zslay-event-loop` / `zslay_event_loop` | RX/TX state machine | `src/event.zig` | OpenCode, Codex, agy |
 | `zslay-c-abi` / `zslay_c_abi` | C ABI surface | `src/c_api.zig`, `include/zslay.h` | OpenCode, Codex, agy |
 | `zslay-node-api` / `zslay_node_api` | Node-API bindings | `bindings/node/` | OpenCode, Codex, agy |
-| `zslay-testing` / `zslay_testing` | Test suite | `src/test.zig` | OpenCode, Codex, agy |
+| `zslay-testing` / `zslay_testing` | Test suite | `tests/main.zig` and `tests/*_tests.zig` | OpenCode, Codex, agy |
 | `zslay-review` / `zslay_review` | Read-only review | any changed file | OpenCode, Codex, agy |
 | `zslay-release` / `zslay_release` | Build, packaging, CI | `build.zig`, `build.zig.zon`, `flake.nix`, `.github/workflows/` | OpenCode, Codex, agy |
 | `zslay-docs` / `zslay_docs` | Documentation | repository documentation | OpenCode, Codex, agy |

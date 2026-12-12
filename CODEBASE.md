@@ -24,8 +24,16 @@ Types are plain, top-level declarations with explicit names. Repeated or inline 
 | `src/event.zig` | Holds the iterative receive/transmit state machine, `ConnConfig` with opt-in `allow_rsv1`, `FrameOptions`, `FrameNode` and its `rsv1()` header accessor, `FragmentState`, the concrete `FrameQueue` alias, checked RX current-frame/remaining and TX overlap accessors, ping/pong preemption, and RFC 7692 first-data-frame RSV1 shape enforcement. |
 | `src/c_api.zig` | Exports the role-aware, bounded C ABI at revision 2, validates opaque handles, guards callback reentrancy, stages receive prefixes, enforces callback/byte send budgets and payload-overlap rules, and bridges caller-owned storage to the Zig state machine through `Conn` accessors rather than queue internals. The C API remains strict with no RSV1 option or frame bit. |
 | `src/root.zig` | Defines the public Zig module and re-exports the supported API. |
-| `src/test.zig` | Tests layouts, queues, frame encoding/decoding, masking, TX accessors, malformed-input resilience, strict/default and negotiated RSV1 behavior, C ABI handles and revision 2, partial sends, and reentrancy. |
-| `src/bench.zig` | Standalone, in-process benchmark for header operations, payload masking, and receive state transitions; prints JSON via `zig build bench -Doptimize=ReleaseFast` and is excluded from the unit test suite. |
+| `tests/main.zig` | Test aggregator: forces semantic analysis of the public module with `refAllDecls(root)` and imports every category file so Zig discovers their tests. |
+| `tests/support.zig` | Shared `init_conn`, `init_conn_with_rsv1`, and `load_header` helpers used by the category files. |
+| `tests/types_tests.zig` | DOD memory layout, wire bit offsets, wire conversion, and named constant tests. |
+| `tests/queue_tests.zig` | Bounded ring buffer tests, including wrapped and discarded indices. |
+| `tests/frame_tests.zig` | Header encode/decode, masking, close validation, length boundaries, and strict/negotiated RSV1 frame tests. |
+| `tests/conn_tests.zig` | Connection receive/transmit state, accessors, fragmentation, ping priority, and RSV1 negotiation tests. |
+| `tests/event_tests.zig` | Transmit draining and message/control length boundary tests. |
+| `tests/c_api_tests.zig` | C ABI handle, callback, budget, reentrancy, revision 2, and result-code tests plus `CApiHarness`. |
+| `tests/fuzz_tests.zig` | Fuzz and deterministic receive stress tests. |
+| `tests/bench.zig` | Standalone, in-process benchmark for header operations, payload masking, and receive state transitions; prints JSON via `zig build bench -Doptimize=ReleaseFast` and is excluded from the unit test suite. |
 | `benchmarks/echo_server.c` | Loopback WebSocket echo adapter with chunked handshakes, pipelined-input draining, an 8 KiB receive buffer, idle retirement, and separate node/transmit storage; built by `zig build bench-echo`. |
 | `src/c_api_smoke.c` | C11 ABI smoke test compiled and linked against the installed `zslay.h` and static library; executed by `zig build test`. |
 
@@ -33,7 +41,7 @@ Types are plain, top-level declarations with explicit names. Repeated or inline 
 
 | File | Purpose |
 | --- | --- |
-| `build.zig` | Builds the Zig module and static C library; defines `test`, `bench`, `bench-echo`, and `check` steps. The `test` step runs Debug and ReleaseSafe suites and compiles, links, and runs the C ABI smoke test. |
+| `build.zig` | Builds the Zig module and static C library; defines `test`, `bench`, `bench-echo`, and `check` steps. The `test` step runs the Debug and ReleaseSafe suites from `tests/main.zig` and compiles, links, and runs the C ABI smoke test. |
 | `build.zig.zon` | Stores package metadata, the minimum Zig version, and published paths. |
 | `include/zslay.h` | Declares the installed C ABI at revision 2, callback/reentrancy contracts, result codes, storage alignment, and borrowed-memory lifetimes. The C surface remains strict and has no RSV1 option or frame bit. |
 | `flake.nix`, `flake.lock` | Pin the Nix development shell, checks, formatter, and cross-platform release builds. |
@@ -47,7 +55,7 @@ Types are plain, top-level declarations with explicit names. Repeated or inline 
 - `CONTRIBUTE.md` and `CODING_CONVENTION.md` define the contributor workflow and style.
 - `SECURITY.md`, `CHANGELOG.md`, and `LICENSE` cover reporting, releases, and licensing.
 - `CI_CD_PIPELINE.md` documents CI and publishing; `.github/` contains workflows and community templates.
-- `benchmarks/CONTRACT.md` defines the in-process benchmark cases, result units, and history rules. Case definitions live in `src/bench.zig`; `scripts/benchmark_history.py` publishes results to the separate `benchmark-data` branch.
+- `benchmarks/CONTRACT.md` defines the in-process benchmark cases, result units, and history rules. Case definitions live in `tests/bench.zig`; `scripts/benchmark_history.py` publishes results to the separate `benchmark-data` branch.
 - `benchmarks/ECHO_CONTRACT.md` defines the loopback echo workload and metrics. `scripts/benchmark_echo.py` supplies the independent standard-library client; the `benchmark-data` branch keeps echo records under `echo/`.
 - `AGENTS.md`, `CLAUDE.md`, `SKILL.md`, `.agents/`, and `skills-lock.json` contain repository-specific AI agent guidance.
 - `AGENT_DIRECTORY.md` maps the specialized sub-agents to owned paths, delegation rules, and skill coverage.
