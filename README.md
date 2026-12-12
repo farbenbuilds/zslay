@@ -84,7 +84,7 @@ pre-commit install
 ```bash
 zig build test
 ```
-*This runs the Debug and ReleaseSafe suites and also compiles, links, and runs the C11 ABI smoke test (`src/c_api_smoke.c`) against the installed `zslay.h` and static library.*
+*This runs the Debug and ReleaseSafe suites and also compiles, links, and runs the C11 ABI smoke test (`tests/c_api_smoke.c`) against the installed `zslay.h` and static library.*
 
 **5. Run the in-process benchmark**
 ```bash

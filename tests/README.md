@@ -1,8 +1,8 @@
 # zslay test suite
 
-The repository-root `tests/` tree holds the Zig test suite and the standalone
-benchmark. Production sources stay in `src/`; the aggregator, shared helpers,
-category files, and the standalone benchmark live here.
+The repository-root `tests/` tree holds the Zig test suite, the standalone
+benchmark, and the C ABI smoke test. Production sources stay in `src/`; the
+aggregator, shared helpers, and category files live here.
 
 `tests/`, `benchmarks/`, and `scripts/` are repository-only and excluded from
 the published package, so `zig build test`, `zig build bench`, and the
@@ -22,6 +22,7 @@ repository scripts require a full checkout rather than a `zig fetch` download.
 | `c_api_tests.zig` | C ABI handles, callbacks, budgets, reentrancy, and result codes. |
 | `fuzz_tests.zig` | Fuzz and deterministic receive stress coverage. |
 | `bench.zig` | Standalone in-process benchmark run with `zig build bench`. |
+| `c_api_smoke.c` | C11 ABI smoke test compiled and linked against the installed `zslay.h` and static library by `zig build test`. |
 
 ## Aggregator rule
 

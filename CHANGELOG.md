@@ -23,6 +23,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
   including the Claude SessionStart compact hook.
 - Restricted the published package paths so `zig fetch` downloads only the build manifest, library
   sources, header, license, and README; `tests/`, `scripts/`, and `benchmarks/` remain repository-only.
+- Moved the C11 ABI smoke test from `src/` to `tests/` so fetched packages contain only the library.
 - Bump the package version to `0.6.1`.
 
 ## [0.6.0] - 2026-11-28

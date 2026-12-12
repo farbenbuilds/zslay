@@ -1,6 +1,6 @@
 /*
  * Standalone smoke test for the installed zslay C ABI.
- * Build: zig cc -std=c11 -Wall -Wextra -I include -c src/c_api_smoke.c
+ * Build: zig cc -std=c11 -Wall -Wextra -I include -c tests/c_api_smoke.c
  * Link the object against the static zslay library and run it; exit code 0
  * means every checked contract held.
  */
