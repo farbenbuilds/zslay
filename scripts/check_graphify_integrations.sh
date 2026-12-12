@@ -37,6 +37,8 @@ done
 
 grep -q 'hook-guard search' .claude/settings.json || fail '.claude/settings.json has no graphify search hook'
 grep -q 'hook-guard read' .claude/settings.json || fail '.claude/settings.json has no graphify read hook'
+grep -q '"SessionStart"' .claude/settings.json || fail '.claude/settings.json has no SessionStart hook'
+grep -q 'hook-guard compact' .claude/settings.json || fail '.claude/settings.json has no graphify compact hook'
 grep -q 'skills/graphify' .claude/CLAUDE.md || fail '.claude/CLAUDE.md has no graphify skill registration'
 grep -q 'hook-check' .codex/hooks.json || fail '.codex/hooks.json has no graphify hook'
 grep -q 'graphify query' .agents/rules/graphify.md || fail '.agents/rules/graphify.md lacks the graphify query rule'
