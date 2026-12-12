@@ -42,7 +42,7 @@ Types are plain, top-level declarations with explicit names. Repeated or inline 
 | File | Purpose |
 | --- | --- |
 | `build.zig` | Builds the Zig module and static C library; defines `test`, `bench`, `bench-echo`, and `check` steps. The `test` step runs the Debug and ReleaseSafe suites from `tests/main.zig` and compiles, links, and runs the C ABI smoke test. |
-| `build.zig.zon` | Stores package metadata, the minimum Zig version, and published paths. |
+| `build.zig.zon` | Stores package metadata, the minimum Zig version, and published paths. The published paths cover the library, header, license, and README and exclude `tests/`, `scripts/`, and `benchmarks/`. |
 | `include/zslay.h` | Declares the installed C ABI at revision 2, callback/reentrancy contracts, result codes, storage alignment, and borrowed-memory lifetimes. The C surface remains strict and has no RSV1 option or frame bit. |
 | `flake.nix`, `flake.lock` | Pin the Nix development shell, checks, formatter, and cross-platform release builds. |
 | `.envrc` | Loads the Nix flake through direnv. |
