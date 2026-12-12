@@ -59,6 +59,7 @@ Types are plain, top-level declarations with explicit names. Repeated or inline 
 - `benchmarks/ECHO_CONTRACT.md` defines the loopback echo workload and metrics. `scripts/benchmark_echo.py` supplies the independent standard-library client; the `benchmark-data` branch keeps echo records under `echo/`.
 - `AGENTS.md`, `CLAUDE.md`, `SKILL.md`, `.agents/`, and `skills-lock.json` contain repository-specific AI agent guidance.
 - `AGENT_DIRECTORY.md` maps the specialized sub-agents to owned paths, delegation rules, and skill coverage.
-- `.opencode/agents/`, `.codex/agents/`, and `.agents/agents/` hold the sub-agent definitions that each client discovers.
-- `.opencode/skills/graphify/` and `.codex/skills/graphify/` hold the platform-specific graphify skill. `.opencode/plugins/graphify.js` injects the reminder; `.codex/hooks.json` is a no-op compatibility hook because Codex takes graph guidance from `AGENTS.md`. `graphify-out/` stays local and gitignored.
+- `.opencode/agents/`, `.codex/agents/`, `.claude/agents/`, and `.agents/agents/` hold the sub-agent definitions that each client discovers; `.codex/TEAM_WORKFLOW.md` documents the Codex team procedure.
+- `.opencode/skills/graphify/`, `.codex/skills/graphify/`, `.claude/skills/graphify/`, and `.agents/skills/graphify/` hold the platform graphify skills. `.opencode/plugins/graphify.js` injects the reminder, `.codex/hooks.json` and `.claude/settings.json` register hooks, and `.agents/rules/graphify.md` plus `.agents/workflows/graphify.md` configure Antigravity. `scripts/install_graphify_integrations.sh` refreshes the four copies and `scripts/check_graphify_integrations.sh` verifies them. `graphify-out/` stays local and gitignored.
+- `.agents/skills/orca-cli/` and `.agents/skills/orchestration/` hold the Orca 1.4.295 guides used for optional multi-agent orchestration.
 - `misc/zslay-banner.png` is the README banner asset.

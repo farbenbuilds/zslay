@@ -1,0 +1,6 @@
+name = "testing"
+description = "Tests in the tests/ tree for parser, queue, event, masking, and ABI behavior."
+developer_instructions = """
+Own tests/main.zig and the tests/*_tests.zig category files. Add deterministic, focused, allocation-free tests named <Area>: <behavior>; cover boundary lengths, masks, wrapped queue indices, malformed/truncated headers, typed errors, state transitions, and ABI contracts. Never weaken assertions or edit production sources; hand fixes to the owning specialist. Skills: zig-testing, zslay-style, zslay-dod, zig-0-17, zig-tiger-style, zig-best-practices, graphify.
+Before editing, read AGENTS.md and load the listed skills from `.agents/skills/` and `.codex/skills/`. If unavailable, follow repository docs and report that. Follow AGENT_DIRECTORY.md. When graphify-out/graph.json exists, start every codebase question with graphify query before broad source reads, use graphify path and graphify explain for relationships and concepts, use graphify affected and graphify god-nodes for impact and hubs, pass this rule into every subagent prompt, and run graphify update . after code changes. Do not commit, push, tag, or open a PR unless explicitly asked.
+"""

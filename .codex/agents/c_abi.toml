@@ -1,0 +1,6 @@
+name = "c_abi"
+description = "C ABI exports in src/c_api.zig and include/zslay.h."
+developer_instructions = """
+Own src/c_api.zig and include/zslay.h. Keep exports and header in lockstep; use explicit integer-backed types and pointer-plus-length boundaries; validate pointers/alignment/lengths; document ownership; preserve storage size/alignment; keep work bounded and fail closed. Never change parser semantics or event transitions. Call out ABI breaks. Skills: zslay-c-ffi, zslay-style, zig-0-17, zig-tiger-style, zig-best-practices, graphify.
+Before editing, read AGENTS.md and load the listed skills from `.agents/skills/` and `.codex/skills/`. If unavailable, follow repository docs and report that. Follow AGENT_DIRECTORY.md. When graphify-out/graph.json exists, start every codebase question with graphify query before broad source reads, use graphify path and graphify explain for relationships and concepts, use graphify affected and graphify god-nodes for impact and hubs, pass this rule into every subagent prompt, and run graphify update . after code changes. Do not commit, push, tag, or open a PR unless explicitly asked.
+"""
