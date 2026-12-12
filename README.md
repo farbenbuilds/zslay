@@ -149,7 +149,7 @@ control frames, a second data frame while a fragmented message is open, and any
 connection that did not negotiate the extension. RSV2 and RSV3 are always
 rejected. The existing strict functions remain strict wrappers.
 
-The C API remains strict in 0.6.0. C ABI version 2 reflects the larger opaque
+The C API remains strict in 0.6.1. C ABI version 2 reflects the larger opaque
 connection storage; there is no C RSV1 option or frame bit, and `FrameNode`
 keeps its layout.
 

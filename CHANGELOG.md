@@ -4,6 +4,25 @@ All notable changes to this project will be documented in this file.
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
+## [0.6.1] - 2026-12-12
+
+### Added
+
+- Weekly Dependabot GitHub Actions version updates with grouped minor/patch pull requests.
+- Claude Code project subagents for the architect, developer, reviewer, integrator, parser, event-loop,
+  c-abi, node-api, testing, review, release, and docs roles.
+
+### Changed
+
+- Moved the unit test suite and benchmark into the `tests/` tree and split the suite into focused
+  category files aggregated by `tests/main.zig`.
+- Unified agent names across OpenCode, Codex, agy, and Claude Code; names no longer carry the
+  `zslay-`/`zslay_` prefix.
+- Replaced Herdr orchestration guidance with Orca and added the shared graphify integration scripts.
+- Refreshed the OpenCode, Codex, Claude Code, and Antigravity graphify integrations to 0.9.126,
+  including the Claude SessionStart compact hook.
+- Bump the package version to `0.6.1`.
+
 ## [0.6.0] - 2026-11-28
 
 ### Added
