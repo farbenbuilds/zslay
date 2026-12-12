@@ -4,119 +4,119 @@
     {
       "bytes_per_op": 8,
       "name": "header_encode_masked",
-      "ns_per_op": 0.92,
-      "ops_per_sec": 1086377907.419,
+      "ns_per_op": 1.048,
+      "ops_per_sec": 953870807.738,
       "sample_durations_ns": [
-        91447,
-        109524,
-        92049,
-        92049,
-        92048,
-        92049,
-        92049
+        104144,
+        128811,
+        104836,
+        104836,
+        104826,
+        104826,
+        104836
       ],
       "samples_ns_per_op": [
-        0.914,
-        1.095,
-        0.92,
-        0.92,
-        0.92,
-        0.92,
-        0.92
+        1.041,
+        1.288,
+        1.048,
+        1.048,
+        1.048,
+        1.048,
+        1.048
       ]
     },
     {
       "bytes_per_op": 8,
       "name": "header_decode_masked",
-      "ns_per_op": 6.333,
-      "ops_per_sec": 157892077.607,
+      "ns_per_op": 9.077,
+      "ops_per_sec": 110165523.699,
       "sample_durations_ns": [
-        638101,
-        622597,
-        633163,
-        638731,
-        622587,
-        635296,
-        633344
+        938232,
+        907314,
+        907725,
+        909138,
+        907495,
+        906143,
+        1047186
       ],
       "samples_ns_per_op": [
-        6.381,
-        6.226,
-        6.332,
-        6.387,
-        6.226,
-        6.353,
-        6.333
+        9.382,
+        9.073,
+        9.077,
+        9.091,
+        9.075,
+        9.061,
+        10.472
       ]
     },
     {
       "bytes_per_op": 1024,
       "name": "payload_mask_1024b",
-      "ns_per_op": 19.629,
-      "ops_per_sec": 50944381.472,
+      "ns_per_op": 22.987,
+      "ops_per_sec": 43502603.413,
       "sample_durations_ns": [
-        2013111,
-        1974213,
-        1962925,
-        1995694,
-        1961854,
-        1962655,
-        1962495
+        2311988,
+        2308932,
+        2227140,
+        2215497,
+        2298713,
+        2165163,
+        2328228
       ],
       "samples_ns_per_op": [
-        20.131,
-        19.742,
-        19.629,
-        19.957,
-        19.619,
-        19.627,
-        19.625
+        23.12,
+        23.089,
+        22.271,
+        22.155,
+        22.987,
+        21.652,
+        23.282
       ]
     },
     {
       "bytes_per_op": 136,
       "name": "conn_rx_state_128b",
-      "ns_per_op": 20.162,
-      "ops_per_sec": 49599115.152,
+      "ns_per_op": 25.749,
+      "ops_per_sec": 38836022.275,
       "sample_durations_ns": [
-        2010127,
-        2007852,
-        2021844,
-        2033923,
-        2025179,
-        2016165,
-        2012780
+        2577324,
+        2566212,
+        2563968,
+        2562004,
+        2619793,
+        2602400,
+        2574929
       ],
       "samples_ns_per_op": [
-        20.101,
-        20.079,
-        20.218,
-        20.339,
-        20.252,
-        20.162,
-        20.128
+        25.773,
+        25.662,
+        25.64,
+        25.62,
+        26.198,
+        26.024,
+        25.749
       ]
     }
   ],
-  "contract_sha256": "0654a1fc00a723f950b001981660993485abcd727d18efdc85e39cb68604ccbc",
+  "contract_sha256": "0348f44139d26331d044e853cf7b5d09636000aa2f3ac8d660ce2f27f1374b9b",
   "github": {
     "event": "schedule",
     "repository": "farbenbuilds/zslay",
     "run_attempt": "1",
-    "run_id": "48858596934"
+    "run_id": "49007843635"
   },
   "iterations_per_sample": 100000,
-  "record_id": "48858596934-1-5a3dd8e713d6",
-  "recorded_at": "2026-12-11T19:32:08Z",
+  "record_id": "49007843635-1-71f612b76a17",
+  "recorded_at": "2026-12-12T18:10:34Z",
   "repetitions": 7,
   "runner": {
-    "cpu": "AMD EPYC 9V74 80-Core Processor",
+    "cpu": "AMD EPYC 7763 64-Core Processor",
     "image": "ubuntu26",
     "kernel": "7.0.0-1020-azure",
     "machine": "x86_64"
   },
   "schema_version": 1,
-  "source_sha": "5a3dd8e713d63dc164fb54097136c66723b9d9d3",
+  "source_sha": "71f612b76a1755c9621a01d2fa290b4263650326",
   "toolchain": {
     "flake_lock_sha256": "ad18a9e9aa7c58a7d7ba611320161e83ebf14ca2cc95582f5517d056ed31616f",
     "optimize": "ReleaseFast",
