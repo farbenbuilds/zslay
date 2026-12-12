@@ -21,6 +21,8 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 - Replaced Herdr orchestration guidance with Orca and added the shared graphify integration scripts.
 - Refreshed the OpenCode, Codex, Claude Code, and Antigravity graphify integrations to 0.9.126,
   including the Claude SessionStart compact hook.
+- Restricted the published package paths so `zig fetch` downloads only the build manifest, library
+  sources, header, license, and README; `tests/`, `scripts/`, and `benchmarks/` remain repository-only.
 - Bump the package version to `0.6.1`.
 
 ## [0.6.0] - 2026-11-28

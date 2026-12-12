@@ -4,6 +4,10 @@ The repository-root `tests/` tree holds the Zig test suite and the standalone
 benchmark. Production sources stay in `src/`; the aggregator, shared helpers,
 category files, and the standalone benchmark live here.
 
+`tests/`, `benchmarks/`, and `scripts/` are repository-only and excluded from
+the published package, so `zig build test`, `zig build bench`, and the
+repository scripts require a full checkout rather than a `zig fetch` download.
+
 ## Layout
 
 | File | Coverage |
