@@ -88,6 +88,9 @@ keeps the specialists under `.opencode/agents/` and the workflow roles under
    `docs`.
 9. No agent commits, pushes, tags, or opens a pull request unless the user
    explicitly asked.
+10. Every opened or updated pull request must have an assignee and at least one
+    existing repository label; an unassigned or unlabeled pull request is not
+    ready for review. Do not add labels as part of documentation work.
 
 ## Required Checks
 
