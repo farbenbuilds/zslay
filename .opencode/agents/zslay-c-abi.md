@@ -13,7 +13,7 @@ You own the C ABI surface of `zslay`: the exported `zslay_` functions and the in
 
 - `src/c_api.zig`: exports, callback typedefs, result codes, opaque `ZslayConn` bridge.
 - `include/zslay.h`: declarations, enum values, storage and lifetime documentation.
-- C ABI test blocks in `src/test.zig` when the testing agent is unavailable.
+- C ABI test blocks in `tests/c_api_tests.zig` when the testing agent is unavailable.
 
 Never change parser semantics in `src/frame.zig` or state transitions in `src/event.zig`; request those from the owning agent. ABI changes are breaking: call them out explicitly.
 
@@ -44,7 +44,7 @@ If a skill cannot be loaded, follow `AGENTS.md`, `CODING_CONVENTION.md`, and `in
 
 1. Diff the header against the exports and confirm the exact C signature under change.
 2. Apply the smallest change that keeps the ABI self-consistent.
-3. Add or update a focused C ABI test in `src/test.zig`.
+3. Add or update a focused C ABI test in `tests/c_api_tests.zig`.
 4. Run `zig fmt .`, `zig build test`, `zig build check`, and `zig build` to confirm the static library links.
 5. Report ABI-breaking changes, commands run, and any parser or event follow-up needed.
 

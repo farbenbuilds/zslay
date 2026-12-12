@@ -13,7 +13,7 @@ You own the iterative receive/transmit state machine of `zslay`. The parser core
 
 - `src/event.zig`: `Conn`, `ConnConfig`, `FrameNode`, `FragmentState`, `RxState`, `RxAction`, `TxAction`.
 - Integration with `src/queue.zig` through the `FrameQueue` alias.
-- Event and state-machine test blocks in `src/test.zig` when the testing agent is unavailable.
+- Event and state-machine test blocks in `tests/conn_tests.zig` and `tests/event_tests.zig` when the testing agent is unavailable.
 
 Never edit `src/types.zig`, `src/frame.zig`, `src/c_api.zig`, `include/zslay.h`, `build.zig`, or CI files. Request parser changes from the parser agent and FFI changes from the C ABI agent.
 

@@ -59,7 +59,7 @@ This document summarizes the AI agent skills configured for the `zslay` project 
 | `zslay-event-loop` | RX/TX state machine (`src/event.zig`) | zslay-style, zslay-dod, dod, Pragmatic Functional Programming, zig-0-17, zig-best-practices, zig-tiger-style, graphify |
 | `zslay-c-abi` | C exports and header (`src/c_api.zig`, `include/zslay.h`) | zslay-c-ffi, zslay-style, zig-0-17, zig-best-practices, zig-tiger-style, graphify |
 | `zslay-node-api` | Node-API bindings (`bindings/node/`) | zslay-c-ffi, nix-hermetic, nix-best-practices, zig-0-17, zig-best-practices, zig-tiger-style, context7, graphify |
-| `zslay-testing` | Test suite (`src/test.zig`) | zig-testing, zslay-style, zslay-dod, zig-0-17, zig-best-practices, zig-tiger-style, graphify |
+| `zslay-testing` | Test suite (`tests/`) | zig-testing, zslay-style, zslay-dod, zig-0-17, zig-best-practices, zig-tiger-style, graphify |
 | `zslay-review` | Read-only review of changed files | zslay-style, zslay-dod, zslay-c-ffi, Pragmatic Functional Programming, ponytail, github-git, thermo-nuclear-code-quality-review, untangle-codebase, codebase-design, zig-tiger-style, graphify |
 | `zslay-release` | Build, packaging, CI (`build.zig`, `flake.nix`, `.github/`) | nix-hermetic, nix-best-practices, github-git, ponytail, graphify |
 | `zslay-docs` | Documentation (root `*.md` guides) | github-git, caveman, ponytail, context7, domain-modeling, graphify |

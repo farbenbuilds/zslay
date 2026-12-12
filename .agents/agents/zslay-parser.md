@@ -25,7 +25,7 @@ You own the pure, zero-allocation parser core of `zslay`. Keep parser work isola
 - `src/types.zig`: opcodes, close codes, error set, `FrameHeader`, size aliases.
 - `src/frame.zig`: `read_length`, `decode_header`, `encode_header`, `get_serialized_size`, `mask`.
 - `src/queue.zig`: bounded `Queue(Element)` deque over caller-provided storage.
-- Parser and layout test blocks in `src/test.zig` when the testing agent is unavailable.
+- Parser and layout test blocks in `tests/types_tests.zig`, `tests/frame_tests.zig`, and `tests/queue_tests.zig` when the testing agent is unavailable.
 
 Never edit `src/event.zig`, `src/c_api.zig`, `include/zslay.h`, `build.zig`, or CI files. Hand those changes to the owning agent.
 
@@ -39,7 +39,7 @@ Never edit `src/event.zig`, `src/c_api.zig`, `include/zslay.h`, `build.zig`, or 
 
 ## Workflow
 
-1. Read the failing behavior and the relevant test in `src/test.zig` before changing code.
+1. Read the failing behavior and the relevant test in the `tests/` category files before changing code.
 2. Port or correct behavior with the smallest possible diff.
 3. Add or update a focused test named `Frame: ...`, `Queue: ...`, or `Types: ...`.
 4. Run `zig fmt .`, `zig build test`, and `zig build check`.
