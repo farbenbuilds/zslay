@@ -107,7 +107,7 @@ pub fn build(b: *std.Build) void {
         }),
     });
     c_smoke.root_module.addCSourceFile(.{
-        .file = b.path("src/c_api_smoke.c"),
+        .file = b.path("tests/c_api_smoke.c"),
         .flags = &.{ "-std=c11", "-Wall", "-Wextra", "-Werror" },
     });
     c_smoke.root_module.addIncludePath(b.path("include"));

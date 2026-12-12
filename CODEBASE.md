@@ -34,8 +34,8 @@ Types are plain, top-level declarations with explicit names. Repeated or inline 
 | `tests/c_api_tests.zig` | C ABI handle, callback, budget, reentrancy, revision 2, and result-code tests plus `CApiHarness`. |
 | `tests/fuzz_tests.zig` | Fuzz and deterministic receive stress tests. |
 | `tests/bench.zig` | Standalone, in-process benchmark for header operations, payload masking, and receive state transitions; prints JSON via `zig build bench -Doptimize=ReleaseFast` and is excluded from the unit test suite. |
+| `tests/c_api_smoke.c` | C11 ABI smoke test compiled and linked against the installed `zslay.h` and static library; executed by `zig build test`. |
 | `benchmarks/echo_server.c` | Loopback WebSocket echo adapter with chunked handshakes, pipelined-input draining, an 8 KiB receive buffer, idle retirement, and separate node/transmit storage; built by `zig build bench-echo`. |
-| `src/c_api_smoke.c` | C11 ABI smoke test compiled and linked against the installed `zslay.h` and static library; executed by `zig build test`. |
 
 ## Build and Environment
 

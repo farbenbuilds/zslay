@@ -35,7 +35,7 @@ Tests the core parser logic, Data-Oriented Design (DOD) memory layouts, and stat
 - Commands:
   - `nix develop -c zig fmt --check .`
   - `nix flake check --print-build-logs`
-- Scope: `flake check` builds the native and musl `test` derivations, which run `zig build test`. That step executes all `test` blocks imported by `tests/main.zig` from the category files in the `tests/` tree in Debug and ReleaseSafe, and also compiles, links, and runs the C11 ABI smoke test `src/c_api_smoke.c`.
+- Scope: `flake check` builds the native and musl `test` derivations, which run `zig build test`. That step executes all `test` blocks imported by `tests/main.zig` from the category files in the `tests/` tree in Debug and ReleaseSafe, and also compiles, links, and runs the C11 ABI smoke test `tests/c_api_smoke.c`.
 - Pull-request path filter: Zig sources, flake files, workflows, `include/`, `build.zig`, and `**/*.c`.
 
 ## Benchmark Pipeline (`benchmark.yml`)
