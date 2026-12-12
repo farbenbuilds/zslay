@@ -17,3 +17,11 @@ repos:
       - id: check-yaml
       - id: check-added-large-files
       - id: check-merge-conflict
+  - repo: local
+    hooks:
+      - id: graphify-integrations
+        name: graphify integrations
+        entry: sh scripts/check_graphify_integrations.sh
+        language: system
+        files: ^(AGENTS\.md|CLAUDE\.md|\.agents/.*|\.claude/.*|\.codex/.*|\.opencode/.*|scripts/(install|check)_graphify_integrations\.sh)$
+        pass_filenames: false

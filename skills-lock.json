@@ -1,12 +1,6 @@
 {
   "version": 1,
   "skills": {
-    "Pragmatic Functional Programming": {
-      "source": "whatiskadudoing/fp-ts-skills",
-      "sourceType": "github",
-      "skillPath": "skills/fp-pragmatic/SKILL.md",
-      "computedHash": "87954ecd16fc0afe6de13ac6837d0dfa556ce9718498919fe23b65b236f22d0d"
-    },
     "caveman": {
       "source": "juliusbrussee/caveman",
       "sourceType": "github",
@@ -49,12 +43,6 @@
       "skillPath": "skills/productivity/grilling/SKILL.md",
       "computedHash": "f09fd571ad1a759e809b5a3e8327c95221635793b89df9e01c0caeea27f13244"
     },
-    "herdr": {
-      "source": ".agents/skills/herdr",
-      "sourceType": "local",
-      "skillPath": "SKILL.md",
-      "computedHash": "a3b59317f60f6ecdb8bbc537e340faaf9dd08826fd30c84ed947eaa7a28db91b"
-    },
     "improve-codebase-architecture": {
       "source": "mattpocock/skills",
       "sourceType": "github",
@@ -67,11 +55,29 @@
       "skillPath": ".claude/skills/nix-best-practices/SKILL.md",
       "computedHash": "f6d14bf40d4b505dd50cb389711eae74bc1459740adb27f4641cd75c21042311"
     },
+    "orca-cli": {
+      "source": ".agents/skills/orca-cli",
+      "sourceType": "local",
+      "skillPath": "SKILL.md",
+      "computedHash": "b364440e8d6c993479e93e11a27eafa979d37cf6cc985173d5a68fd96734eae9"
+    },
+    "orchestration": {
+      "source": ".agents/skills/orchestration",
+      "sourceType": "local",
+      "skillPath": "SKILL.md",
+      "computedHash": "20bb631a76a1d1a9d7a721cf6ffbb7093523c8fee7a7f1d7b83b1ff5c596f576"
+    },
     "ponytail": {
       "source": "dietrichgebert/ponytail",
       "sourceType": "github",
       "skillPath": "skills/ponytail/SKILL.md",
       "computedHash": "210fa0831f649ce9f8a305f7b7c8cf2a0dd09ac4dd53067109941b96e7811d4e"
+    },
+    "Pragmatic Functional Programming": {
+      "source": "whatiskadudoing/fp-ts-skills",
+      "sourceType": "github",
+      "skillPath": "skills/fp-pragmatic/SKILL.md",
+      "computedHash": "87954ecd16fc0afe6de13ac6837d0dfa556ce9718498919fe23b65b236f22d0d"
     },
     "thermo-nuclear-code-quality-review": {
       "source": "cursor/plugins",

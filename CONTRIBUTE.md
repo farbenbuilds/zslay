@@ -85,7 +85,7 @@ Every time you run `git commit`, the following checks will execute automatically
 1. **zig-fmt**: Auto-formats staged `.zig` files.
 2. **zig-build-test**: Runs `zig build test`, which covers Debug and ReleaseSafe suites plus the C ABI smoke test.
 
-Generic hygiene hooks (`trailing-whitespace`, `end-of-file-fixer`, `check-yaml`, `check-added-large-files`, `check-merge-conflict`) also run.
+Generic hygiene hooks (`trailing-whitespace`, `end-of-file-fixer`, `check-yaml`, `check-added-large-files`, `check-merge-conflict`) also run, plus a local `graphify-integrations` hook that verifies the OpenCode, Codex, Claude Code, and Antigravity graphify files.
 
 To run all checks manually across the entire codebase at any time:
 
@@ -96,16 +96,16 @@ pre-commit run --all-files
 
 ## AI Agent Workflows
 
-Specialized sub-agents are defined for OpenCode in `.opencode/agents/`, for Codex in `.codex/agents/`, and for agy in `.agents/agents/`. Claude Code loads `CLAUDE.md`, which imports `AGENTS.md`; the same ownership and review rules apply. All agents follow the same repository rules as human contributors: one scope per change, `zig fmt --check .`, and `zig build test` before review.
+Specialized sub-agents are defined for OpenCode in `.opencode/agents/`, for Codex in `.codex/agents/`, for agy in `.agents/agents/`, and for Claude Code in `.claude/agents/`. Claude Code loads `CLAUDE.md`, which imports `AGENTS.md`; the same ownership and review rules apply. All agents follow the same repository rules as human contributors: one scope per change, `zig fmt --check .`, and `zig build test` before review.
 
-- Use `zslay-parser`, `zslay-event-loop`, `zslay-c-abi`, `zslay-node-api`, `zslay-testing`, `zslay-release`, and `zslay-docs` for isolated work in their owned paths.
-- Use `zslay-review` (read-only) before opening or merging a pull request. Strict maintainability passes use `thermo-nuclear-code-quality-review`; whole-codebase structural refactors use `untangle-codebase`.
-- Use `agy --agent zslay-parser` or the `/agents` picker for the agy definitions. For unattended worker panes, add `--mode auto`. The agy team roles are `zslay-architect`, `zslay-developer`, `zslay-reviewer`, and `zslay-integrator`.
+- Use `parser`, `event-loop`, `c-abi`, `node-api`, `testing`, `release`, and `docs` for isolated work in their owned paths.
+- Use `review` (read-only) before opening or merging a pull request. Strict maintainability passes use `thermo-nuclear-code-quality-review`; whole-codebase structural refactors use `untangle-codebase`.
+- Use the plain role names in every client; Codex uses underscore names such as `event_loop`, `c_abi`, and `node_api`. The agy definitions are selected with `agy --agent parser` or the `/agents` picker; for unattended worker panes, add `--mode auto`. The team roles are `architect`, `developer`, `reviewer`, and `integrator`.
 - Agents hand cross-scope changes to the owning agent instead of editing outside their scope.
 - Do not let an agent commit, push, tag, or open a pull request unless you explicitly asked for it.
-- For coordinated work, use the architect → developer → reviewer → integrator sequence. The architect may run `improve-codebase-architecture`, `untangle-codebase`, `codebase-design`, `grilling`, and `grill-me` for design work; untangle implementation and domain document writes go to the developer or `zslay-docs`.
-- For optional Herdr orchestration, follow the activation, role, and worker rules in [AGENTS.md](AGENTS.md#optional-herdr-orchestration).
-- For codebase questions, run `graphify query` before raw search when `graphify-out/graph.json` exists. The detailed roster, ownership, and skill coverage live in [AGENT_DIRECTORY.md](AGENT_DIRECTORY.md).
+- For coordinated work, use the architect → developer → reviewer → integrator sequence. The architect may run `improve-codebase-architecture`, `untangle-codebase`, `codebase-design`, `grilling`, and `grill-me` for design work; untangle implementation and domain document writes go to the developer or `docs`.
+- For optional Orca orchestration, follow the activation, role, and worker rules in [AGENTS.md](AGENTS.md#optional-orca-orchestration).
+- For codebase questions, run `graphify query` before raw search when `graphify-out/graph.json` exists. Refresh the four graphify integrations with `sh scripts/install_graphify_integrations.sh` and verify them with `sh scripts/check_graphify_integrations.sh`. The detailed roster, ownership, and skill coverage live in [AGENT_DIRECTORY.md](AGENT_DIRECTORY.md).
 
 The roster, owned paths, delegation rules, and skill coverage matrix live in [AGENT_DIRECTORY.md](AGENT_DIRECTORY.md).
 
