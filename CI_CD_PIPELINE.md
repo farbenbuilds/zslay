@@ -13,6 +13,10 @@ For the step-by-step release procedure, see [CONTRIBUTE.md](CONTRIBUTE.md); for 
 | `.github/workflows/benchmark.yml` | Pull request into `main`, nightly schedule, manual dispatch | Core and loopback echo benchmarks, PR artifacts, and `benchmark-data` history |
 | `.github/workflows/publish.yml`   | Push of a version tag matching `v*`              | Release verification, cross-platform build via Nix, GitHub release      |
 
+## Dependabot (`dependabot.yml`)
+
+GitHub Actions are pinned to immutable commit SHAs. Dependabot checks the `github-actions` ecosystem weekly (Monday 06:00 UTC) and opens pull requests that update those pins along with the version comment. Minor and patch updates across all actions are grouped and merged as a single `actions-minor-patch` pull request; major updates arrive one action at a time and are reviewed individually.
+
 ## Lint Pipeline (`lint.yml`)
 
 Runs on every pull request into `main` that modifies `.zig`, `.zon`, or `build.zig` files:
