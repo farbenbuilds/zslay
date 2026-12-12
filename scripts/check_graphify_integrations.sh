@@ -14,6 +14,7 @@ required="
 .codex/hooks.json
 .claude/skills/graphify/SKILL.md
 .claude/settings.json
+.claude/CLAUDE.md
 .agents/skills/graphify/SKILL.md
 .agents/rules/graphify.md
 .agents/workflows/graphify.md
@@ -36,6 +37,7 @@ done
 
 grep -q 'hook-guard search' .claude/settings.json || fail '.claude/settings.json has no graphify search hook'
 grep -q 'hook-guard read' .claude/settings.json || fail '.claude/settings.json has no graphify read hook'
+grep -q 'skills/graphify' .claude/CLAUDE.md || fail '.claude/CLAUDE.md has no graphify skill registration'
 grep -q 'hook-check' .codex/hooks.json || fail '.codex/hooks.json has no graphify hook'
 grep -q 'graphify query' .agents/rules/graphify.md || fail '.agents/rules/graphify.md lacks the graphify query rule'
 grep -q 'graphify' .opencode/plugins/graphify.js || fail '.opencode/plugins/graphify.js lacks the graphify reminder'
@@ -48,7 +50,7 @@ for path in .agents/agents/*.md .opencode/agents/*.md .opencode/agents/team/*.md
     grep -q 'graphify affected' "$path" || fail "$path lacks the graph-first rule"
 done
 
-for path in AGENTS.md CLAUDE.md .codex/TEAM_WORKFLOW.md; do
+for path in AGENTS.md .codex/TEAM_WORKFLOW.md; do
     grep -q 'graphify query' "$path" || fail "$path lacks the graphify query rule"
 done
 

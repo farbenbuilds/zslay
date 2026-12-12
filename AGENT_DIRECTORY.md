@@ -14,7 +14,7 @@ Matching definitions exist for every role:
 | `.claude/agents/<name>.md` | Claude Code project subagents. |
 | `.codex/TEAM_WORKFLOW.md` | Codex team procedure and handoff contract. |
 | `.codex/config.toml` | Codex multi-agent configuration. |
-| `.agents/skills/<name>/SKILL.md` | Shared project skills pinned in `skills-lock.json`, plus the Antigravity graphify copy. |
+| `.agents/skills/<name>/SKILL.md` | Shared upstream skill pack pinned in `skills-lock.json`, locally vendored Orca skills recorded there by hash, and the installer-managed Antigravity graphify copy. |
 | `.opencode/skills/graphify/` | Graphify skill for OpenCode. |
 | `.opencode/plugins/graphify.js` | OpenCode graph reminder plugin. |
 | `.codex/skills/graphify/` | Graphify skill for Codex. |
@@ -90,7 +90,8 @@ keeps the specialists under `.opencode/agents/` and the workflow roles under
    explicitly asked.
 10. Every opened or updated pull request must have an assignee and at least one
     existing repository label; an unassigned or unlabeled pull request is not
-    ready for review. Do not add labels as part of documentation work.
+    ready for review. Documentation work does not apply labels itself, but the
+    pull request owner or orchestrator must still ensure both exist.
 
 ## Required Checks
 

@@ -100,6 +100,8 @@ History follows conventional commits: `<type>(<scope>): <imperative subject>`, f
 
 Pull requests must explain what changed and why, identify the change type, link issues with `Closes #123` when applicable, and confirm formatting and tests. Screenshots are only useful for documentation or branding changes with visible output.
 
+Every pull request opened or updated must have an assignee and at least one existing, correct repository label; an unassigned or unlabeled pull request is not ready for review.
+
 ## graphify
 
 This project has a knowledge graph at `graphify-out/` with god nodes, community structure, and cross-file relationships. The graph is installed for OpenCode (`.opencode/skills/graphify/`, `.opencode/plugins/graphify.js`), Codex (`.codex/skills/graphify/`, `.codex/hooks.json`), Claude Code (`.claude/skills/graphify/`, `.claude/settings.json`), and Google Antigravity (`.agents/skills/graphify/`, `.agents/rules/graphify.md`, `.agents/workflows/graphify.md`). `graphify-out/` is gitignored; rebuild it locally with `graphify update .`.
