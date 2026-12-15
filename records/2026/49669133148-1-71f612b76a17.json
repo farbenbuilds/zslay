@@ -1,0 +1,126 @@
+{
+  "benchmark": "zslay-core",
+  "cases": [
+    {
+      "bytes_per_op": 8,
+      "name": "header_encode_masked",
+      "ns_per_op": 1.133,
+      "ops_per_sec": 882612533.098,
+      "sample_durations_ns": [
+        113298,
+        113273,
+        113300,
+        117977,
+        113402,
+        132247,
+        113263
+      ],
+      "samples_ns_per_op": [
+        1.133,
+        1.133,
+        1.133,
+        1.18,
+        1.134,
+        1.322,
+        1.133
+      ]
+    },
+    {
+      "bytes_per_op": 8,
+      "name": "header_decode_masked",
+      "ns_per_op": 5.597,
+      "ops_per_sec": 178668739.224,
+      "sample_durations_ns": [
+        548798,
+        573404,
+        553424,
+        559695,
+        566475,
+        548799,
+        560621
+      ],
+      "samples_ns_per_op": [
+        5.488,
+        5.734,
+        5.534,
+        5.597,
+        5.665,
+        5.488,
+        5.606
+      ]
+    },
+    {
+      "bytes_per_op": 1024,
+      "name": "payload_mask_1024b",
+      "ns_per_op": 18.796,
+      "ops_per_sec": 53201959.96,
+      "sample_durations_ns": [
+        1886548,
+        1871719,
+        1880804,
+        1869536,
+        1879630,
+        1883466,
+        1878082
+      ],
+      "samples_ns_per_op": [
+        18.865,
+        18.717,
+        18.808,
+        18.695,
+        18.796,
+        18.835,
+        18.781
+      ]
+    },
+    {
+      "bytes_per_op": 136,
+      "name": "conn_rx_state_128b",
+      "ns_per_op": 13.992,
+      "ops_per_sec": 71469053.542,
+      "sample_durations_ns": [
+        1394454,
+        1405881,
+        1373162,
+        1402932,
+        1400336,
+        1399207,
+        1369255
+      ],
+      "samples_ns_per_op": [
+        13.945,
+        14.059,
+        13.732,
+        14.029,
+        14.003,
+        13.992,
+        13.693
+      ]
+    }
+  ],
+  "contract_sha256": "0348f44139d26331d044e853cf7b5d09636000aa2f3ac8d660ce2f27f1374b9b",
+  "github": {
+    "event": "schedule",
+    "repository": "farbenbuilds/zslay",
+    "run_attempt": "1",
+    "run_id": "49669133148"
+  },
+  "iterations_per_sample": 100000,
+  "record_id": "49669133148-1-71f612b76a17",
+  "recorded_at": "2026-12-15T23:03:04Z",
+  "repetitions": 7,
+  "runner": {
+    "cpu": "Intel(R) Xeon(R) 6973P-C",
+    "image": "ubuntu26",
+    "kernel": "7.0.0-1020-azure",
+    "machine": "x86_64"
+  },
+  "schema_version": 1,
+  "source_sha": "71f612b76a1755c9621a01d2fa290b4263650326",
+  "toolchain": {
+    "flake_lock_sha256": "ad18a9e9aa7c58a7d7ba611320161e83ebf14ca2cc95582f5517d056ed31616f",
+    "optimize": "ReleaseFast",
+    "zig": "0.17.1"
+  },
+  "warmup_operations": 10000
+}
