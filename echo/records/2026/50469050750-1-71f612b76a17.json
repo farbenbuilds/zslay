@@ -1,0 +1,238 @@
+{
+  "benchmark": "zslay-echo",
+  "cases": [
+    {
+      "benchmark": "zslay-echo",
+      "connections": 1,
+      "duration_seconds": 5.0,
+      "errors": 0,
+      "name": "echo_1c_128b",
+      "ops_per_sec": 19250.267775028784,
+      "payload_bytes": 128,
+      "repetitions": 3,
+      "rtt_ns": {
+        "p50": 49225,
+        "p95": 56255,
+        "p99": 63967
+      },
+      "samples": [
+        {
+          "duration_seconds": 5.000118755999978,
+          "errors": 0,
+          "operations": 97396,
+          "ops_per_sec": 19478.737356613383,
+          "rtt_ns": {
+            "p50": 49225,
+            "p95": 56145,
+            "p99": 63967
+          }
+        },
+        {
+          "duration_seconds": 5.000086290999974,
+          "errors": 0,
+          "operations": 96253,
+          "ops_per_sec": 19250.267775028784,
+          "rtt_ns": {
+            "p50": 49125,
+            "p95": 56255,
+            "p99": 63155
+          }
+        },
+        {
+          "duration_seconds": 5.000095211000001,
+          "errors": 0,
+          "operations": 96019,
+          "ops_per_sec": 19203.434324362905,
+          "rtt_ns": {
+            "p50": 49414,
+            "p95": 58348,
+            "p99": 66741
+          }
+        }
+      ],
+      "schema_version": 1,
+      "warmup_seconds": 1.0
+    },
+    {
+      "benchmark": "zslay-echo",
+      "connections": 1,
+      "duration_seconds": 5.0,
+      "errors": 0,
+      "name": "echo_1c_1024b",
+      "ops_per_sec": 11954.569023380986,
+      "payload_bytes": 1024,
+      "repetitions": 3,
+      "rtt_ns": {
+        "p50": 78408,
+        "p95": 90937,
+        "p99": 102986
+      },
+      "samples": [
+        {
+          "duration_seconds": 5.000096606,
+          "errors": 0,
+          "operations": 59774,
+          "ops_per_sec": 11954.569023380986,
+          "rtt_ns": {
+            "p50": 84998,
+            "p95": 98298,
+            "p99": 108294
+          }
+        },
+        {
+          "duration_seconds": 5.000079997,
+          "errors": 0,
+          "operations": 60816,
+          "ops_per_sec": 12163.005399211415,
+          "rtt_ns": {
+            "p50": 78408,
+            "p95": 90937,
+            "p99": 102986
+          }
+        },
+        {
+          "duration_seconds": 5.0001546370000085,
+          "errors": 0,
+          "operations": 59506,
+          "ops_per_sec": 11900.831938210295,
+          "rtt_ns": {
+            "p50": 78178,
+            "p95": 90206,
+            "p99": 98388
+          }
+        }
+      ],
+      "schema_version": 1,
+      "warmup_seconds": 1.0
+    },
+    {
+      "benchmark": "zslay-echo",
+      "connections": 64,
+      "duration_seconds": 5.0,
+      "errors": 0,
+      "name": "echo_64c_128b",
+      "ops_per_sec": 30416.18657958075,
+      "payload_bytes": 128,
+      "repetitions": 3,
+      "rtt_ns": {
+        "p50": 2089825,
+        "p95": 2178058,
+        "p99": 2707448
+      },
+      "samples": [
+        {
+          "duration_seconds": 5.0020841429999905,
+          "errors": 0,
+          "operations": 152190,
+          "ops_per_sec": 30425.317857353024,
+          "rtt_ns": {
+            "p50": 2089825,
+            "p95": 2190187,
+            "p99": 2707448
+          }
+        },
+        {
+          "duration_seconds": 5.0014432070000225,
+          "errors": 0,
+          "operations": 151254,
+          "ops_per_sec": 30242.070886320336,
+          "rtt_ns": {
+            "p50": 2083485,
+            "p95": 2120291,
+            "p99": 2277698
+          }
+        },
+        {
+          "duration_seconds": 5.00154743600001,
+          "errors": 0,
+          "operations": 152128,
+          "ops_per_sec": 30416.18657958075,
+          "rtt_ns": {
+            "p50": 2120401,
+            "p95": 2178058,
+            "p99": 2769642
+          }
+        }
+      ],
+      "schema_version": 1,
+      "warmup_seconds": 1.0
+    },
+    {
+      "benchmark": "zslay-echo",
+      "connections": 64,
+      "duration_seconds": 5.0,
+      "errors": 0,
+      "name": "echo_64c_1024b",
+      "ops_per_sec": 15205.205854415657,
+      "payload_bytes": 1024,
+      "repetitions": 3,
+      "rtt_ns": {
+        "p50": 4018647,
+        "p95": 4203536,
+        "p99": 5318651
+      },
+      "samples": [
+        {
+          "duration_seconds": 5.001825534999995,
+          "errors": 0,
+          "operations": 78013,
+          "ops_per_sec": 15596.905460638,
+          "rtt_ns": {
+            "p50": 4018647,
+            "p95": 4203536,
+            "p99": 4802441
+          }
+        },
+        {
+          "duration_seconds": 5.001116112999995,
+          "errors": 0,
+          "operations": 76043,
+          "ops_per_sec": 15205.205854415657,
+          "rtt_ns": {
+            "p50": 3995452,
+            "p95": 5224818,
+            "p99": 5845304
+          }
+        },
+        {
+          "duration_seconds": 5.001078227999983,
+          "errors": 0,
+          "operations": 75136,
+          "ops_per_sec": 15023.960149099323,
+          "rtt_ns": {
+            "p50": 4030266,
+            "p95": 4088203,
+            "p99": 5318651
+          }
+        }
+      ],
+      "schema_version": 1,
+      "warmup_seconds": 1.0
+    }
+  ],
+  "contract_sha256": "0d9d35373fdc3a4a064ed27b72538ac2b3c4c90b3bfefc3a3015991821d0326e",
+  "duration_seconds": 5.0,
+  "github": {
+    "event": "schedule",
+    "repository": "farbenbuilds/zslay",
+    "run_attempt": "1",
+    "run_id": "50469050750"
+  },
+  "record_id": "50469050750-1-71f612b76a17",
+  "recorded_at": "2026-12-19T09:12:05Z",
+  "repetitions": 3,
+  "runner": {
+    "cpu": "AMD EPYC 9V45 96-Core Processor",
+    "image": "ubuntu26",
+    "kernel": "7.0.0-1024-azure",
+    "machine": "x86_64"
+  },
+  "schema_version": 1,
+  "source_sha": "71f612b76a1755c9621a01d2fa290b4263650326",
+  "toolchain": {
+    "flake_lock_sha256": "ad18a9e9aa7c58a7d7ba611320161e83ebf14ca2cc95582f5517d056ed31616f",
+    "optimize": "ReleaseFast",
+    "zig": "0.17.1"
+  },
+  "warmup_seconds": 1.0
+}
