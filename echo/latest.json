@@ -7,46 +7,46 @@
       "duration_seconds": 5.0,
       "errors": 0,
       "name": "echo_1c_128b",
-      "ops_per_sec": 12886.178256003519,
+      "ops_per_sec": 13124.32684964306,
       "payload_bytes": 128,
       "repetitions": 3,
       "rtt_ns": {
-        "p50": 77606,
-        "p95": 104984,
-        "p99": 116333
+        "p50": 70789,
+        "p95": 81043,
+        "p99": 96824
       },
       "samples": [
         {
-          "duration_seconds": 5.000163642000018,
+          "duration_seconds": 5.000138343000003,
           "errors": 0,
-          "operations": 64433,
-          "ops_per_sec": 12886.178256003519,
+          "operations": 66847,
+          "ops_per_sec": 13369.030097653831,
           "rtt_ns": {
-            "p50": 84482,
-            "p95": 104984,
-            "p99": 116333
+            "p50": 71358,
+            "p95": 85128,
+            "p99": 98524
           }
         },
         {
-          "duration_seconds": 5.000129354000023,
+          "duration_seconds": 5.0001802569999825,
           "errors": 0,
-          "operations": 70892,
-          "ops_per_sec": 14178.033202938548,
+          "operations": 65624,
+          "ops_per_sec": 13124.32684964306,
           "rtt_ns": {
-            "p50": 77606,
-            "p95": 168766,
-            "p99": 196876
+            "p50": 70626,
+            "p95": 80632,
+            "p99": 94640
           }
         },
         {
-          "duration_seconds": 5.000144782999996,
+          "duration_seconds": 5.000149918999995,
           "errors": 0,
-          "operations": 63314,
-          "ops_per_sec": 12662.433338982786,
+          "operations": 65524,
+          "ops_per_sec": 13104.407080079007,
           "rtt_ns": {
-            "p50": 68721,
-            "p95": 92816,
-            "p99": 110784
+            "p50": 70789,
+            "p95": 81043,
+            "p99": 96824
           }
         }
       ],
@@ -59,46 +59,46 @@
       "duration_seconds": 5.0,
       "errors": 0,
       "name": "echo_1c_1024b",
-      "ops_per_sec": 7663.412149843306,
+      "ops_per_sec": 8425.213784829994,
       "payload_bytes": 1024,
       "repetitions": 3,
       "rtt_ns": {
-        "p50": 126003,
-        "p95": 154186,
-        "p99": 168437
+        "p50": 117382,
+        "p95": 140203,
+        "p99": 154932
       },
       "samples": [
         {
-          "duration_seconds": 5.00015699299999,
+          "duration_seconds": 5.000229202000014,
           "errors": 0,
-          "operations": 38354,
-          "ops_per_sec": 7670.559155181325,
+          "operations": 42128,
+          "ops_per_sec": 8425.213784829994,
           "rtt_ns": {
-            "p50": 123827,
-            "p95": 149928,
-            "p99": 168437
+            "p50": 113481,
+            "p95": 136798,
+            "p99": 152870
           }
         },
         {
-          "duration_seconds": 5.000181136999998,
+          "duration_seconds": 5.000203524,
           "errors": 0,
-          "operations": 38156,
-          "ops_per_sec": 7630.923551480134,
+          "operations": 42168,
+          "ops_per_sec": 8433.256725971622,
           "rtt_ns": {
-            "p50": 126142,
-            "p95": 154327,
-            "p99": 169607
+            "p50": 117382,
+            "p95": 140203,
+            "p99": 155353
           }
         },
         {
-          "duration_seconds": 5.000122563000019,
+          "duration_seconds": 5.000161297000005,
           "errors": 0,
-          "operations": 38318,
-          "ops_per_sec": 7663.412149843306,
+          "operations": 41365,
+          "ops_per_sec": 8272.733126592968,
           "rtt_ns": {
-            "p50": 126003,
-            "p95": 154186,
-            "p99": 164882
+            "p50": 118133,
+            "p95": 142970,
+            "p99": 154932
           }
         }
       ],
@@ -111,46 +111,46 @@
       "duration_seconds": 5.0,
       "errors": 0,
       "name": "echo_64c_128b",
-      "ops_per_sec": 21260.935110990577,
+      "ops_per_sec": 23313.766919358808,
       "payload_bytes": 128,
       "repetitions": 3,
       "rtt_ns": {
-        "p50": 3047143,
-        "p95": 3129170,
-        "p99": 3198437
+        "p50": 2714686,
+        "p95": 2786972,
+        "p99": 2855522
       },
       "samples": [
         {
-          "duration_seconds": 5.002197740999975,
+          "duration_seconds": 5.001679926000008,
           "errors": 0,
-          "operations": 105714,
-          "ops_per_sec": 21133.510803366804,
+          "operations": 116608,
+          "ops_per_sec": 23313.766919358808,
           "rtt_ns": {
-            "p50": 3020456,
-            "p95": 3093718,
-            "p99": 3150836
+            "p50": 2714686,
+            "p95": 2786972,
+            "p99": 2855522
           }
         },
         {
-          "duration_seconds": 5.0026283169999886,
+          "duration_seconds": 5.001381473000009,
           "errors": 0,
-          "operations": 106431,
-          "ops_per_sec": 21275.016502490293,
+          "operations": 117442,
+          "ops_per_sec": 23481.9120744961,
           "rtt_ns": {
-            "p50": 3068378,
-            "p95": 3211098,
-            "p99": 5158679
+            "p50": 3296438,
+            "p95": 3334409,
+            "p99": 3351060
           }
         },
         {
-          "duration_seconds": 5.002508094999996,
+          "duration_seconds": 5.001887137000011,
           "errors": 0,
-          "operations": 106358,
-          "ops_per_sec": 21260.935110990577,
+          "operations": 113700,
+          "ops_per_sec": 22731.42053904759,
           "rtt_ns": {
-            "p50": 3047143,
-            "p95": 3129170,
-            "p99": 3198437
+            "p50": 2679863,
+            "p95": 2721520,
+            "p99": 2790355
           }
         }
       ],
@@ -163,46 +163,46 @@
       "duration_seconds": 5.0,
       "errors": 0,
       "name": "echo_64c_1024b",
-      "ops_per_sec": 9522.420963334705,
+      "ops_per_sec": 10185.747062701541,
       "payload_bytes": 1024,
       "repetitions": 3,
       "rtt_ns": {
-        "p50": 6290127,
-        "p95": 6426040,
-        "p99": 7002789
+        "p50": 6346364,
+        "p95": 7503516,
+        "p99": 7541490
       },
       "samples": [
         {
-          "duration_seconds": 5.001459206999982,
+          "duration_seconds": 5.001971524999988,
           "errors": 0,
-          "operations": 47626,
-          "ops_per_sec": 9522.420963334705,
+          "operations": 53744,
+          "ops_per_sec": 10744.563364942413,
           "rtt_ns": {
-            "p50": 6290127,
-            "p95": 6406621,
-            "p99": 7002789
+            "p50": 5578632,
+            "p95": 7515747,
+            "p99": 7650150
           }
         },
         {
-          "duration_seconds": 5.002179515000023,
+          "duration_seconds": 5.001498632000022,
           "errors": 0,
-          "operations": 44669,
-          "ops_per_sec": 8929.907426562997,
+          "operations": 50944,
+          "ops_per_sec": 10185.747062701541,
           "rtt_ns": {
-            "p50": 6295085,
-            "p95": 6426040,
-            "p99": 6509907
+            "p50": 6346364,
+            "p95": 7503516,
+            "p99": 7541490
           }
         },
         {
-          "duration_seconds": 5.001712942000012,
+          "duration_seconds": 5.002118530000018,
           "errors": 0,
-          "operations": 48926,
-          "ops_per_sec": 9781.84885205271,
+          "operations": 48169,
+          "ops_per_sec": 9629.719829929705,
           "rtt_ns": {
-            "p50": 6268723,
-            "p95": 7504079,
-            "p99": 8722316
+            "p50": 7377754,
+            "p95": 7479075,
+            "p99": 7509869
           }
         }
       ],
@@ -216,13 +216,13 @@
     "event": "schedule",
     "repository": "farbenbuilds/zslay",
     "run_attempt": "1",
-    "run_id": "51770338577"
+    "run_id": "51930952342"
   },
-  "record_id": "51770338577-1-71f612b76a17",
-  "recorded_at": "2026-12-25T10:30:06Z",
+  "record_id": "51930952342-1-71f612b76a17",
+  "recorded_at": "2026-12-26T09:57:09Z",
   "repetitions": 3,
   "runner": {
-    "cpu": "Intel(R) Xeon(R) Platinum 8370C CPU @ 2.80GHz",
+    "cpu": "INTEL(R) XEON(R) PLATINUM 8573C",
     "image": "ubuntu26",
     "kernel": "7.0.0-1024-azure",
     "machine": "x86_64"
