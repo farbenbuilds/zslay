@@ -2,6 +2,12 @@
   "benchmark": "zslay-echo",
   "records": [
     {
+      "record_id": "52733010962-1-71f612b76a17",
+      "record_path": "records/2026/52733010962-1-71f612b76a17.json",
+      "recorded_at": "2026-12-30T10:44:42Z",
+      "source_sha": "71f612b76a1755c9621a01d2fa290b4263650326"
+    },
+    {
       "record_id": "52505309246-1-71f612b76a17",
       "record_path": "records/2026/52505309246-1-71f612b76a17.json",
       "recorded_at": "2026-12-29T10:57:38Z",
